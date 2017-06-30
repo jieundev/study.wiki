@@ -43,4 +43,4 @@ git checkout <branchname>
 
 [테스트 링크](https://github.com/jelee42/study)
 
-[[미생성된 문서]](https://github.com/jelee42/study/wiki/미생성된 문서)
+[[여기|https://github.com/jelee42/study/wiki/미생성된 문서]]를 클릭하세요.
